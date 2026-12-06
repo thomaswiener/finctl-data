@@ -1,0 +1,35 @@
+number,name,type,vat_field,auto,default_rate
+1000,Kasse,cash,,,
+1200,Bank,cash,,,
+1780,Umsatzsteuer-Vorauszahlungen,tax,,,0
+1790,Umsatzsteuer Vorjahr,tax,,,0
+1800,Privatentnahmen allgemein,private,,,0
+1890,Privateinlagen,private,,,0
+3123,Sonstige Leistungen EU-Unternehmer 19 % VSt und 19 % USt (§ 13b),expense,46,Y,19
+420,Büroeinrichtung,expense,,,
+4360,Versicherungen,expense,,,0
+4380,Beiträge,expense,,,0
+4600,Werbekosten,expense,,,19
+4650,Bewirtungskosten,expense,,,19
+4673,RK Unt. Fahrtkosten,expense,,,7
+4674,RK Unt. Verpflegungsmehraufwand,expense,,,0
+4676,RK Unt. Übern.aufwand und Nebenkosten,expense,,,7
+480,Geringwertige Wirtschaftsgüter bis 800 €,expense,,,
+4806,Wartungskosten Hard- und Software,expense,,,19
+4830,Abschreibungen Sachanlagen,expense,,,0
+4855,Sofortabschreibung GWG,expense,,,19
+490,Sonstige Betriebs- und Geschäftsausstattung,expense,,,
+4900,Sonstige betriebliche Aufwendungen,expense,,,19
+4910,Porto,expense,,,0
+4920,Telefon,expense,,,19
+4925,Telefax und Internetkosten,expense,,,19
+4930,Bürobedarf,expense,,,19
+4940,"Zeitschriften, Bücher",expense,,,7
+4945,Fortbildungskosten,expense,,,19
+4950,Rechts- und Beratungskosten,expense,,,19
+4955,Buchführungskosten,expense,,,19
+4964,Aufwendungen für Lizenzen / Software-Abos,expense,,,19
+4970,Nebenkosten des Geldverkehrs,expense,,,0
+8336,"Erlöse sonstige Leistungen EU, Leistungsempfänger schuldet USt (§ 13b)",revenue,21,,0
+8338,"Erlöse Leistungen Drittland, im Inland nicht steuerbar",revenue,45,,0
+8400,Erlöse 19 % USt,revenue,,Y,19
