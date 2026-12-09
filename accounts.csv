@@ -1,35 +1,45 @@
-number,name,type,vat_field,auto,default_rate
-1000,Kasse,cash,,,
-1200,Bank,cash,,,
-1780,Umsatzsteuer-Vorauszahlungen,tax,,,0
-1790,Umsatzsteuer Vorjahr,tax,,,0
-1800,Privatentnahmen allgemein,private,,,0
-1890,Privateinlagen,private,,,0
-3123,Sonstige Leistungen EU-Unternehmer 19 % VSt und 19 % USt (§ 13b),expense,46,Y,19
-420,Büroeinrichtung,expense,,,
-4360,Versicherungen,expense,,,0
-4380,Beiträge,expense,,,0
-4600,Werbekosten,expense,,,19
-4650,Bewirtungskosten,expense,,,19
-4673,RK Unt. Fahrtkosten,expense,,,7
-4674,RK Unt. Verpflegungsmehraufwand,expense,,,0
-4676,RK Unt. Übern.aufwand und Nebenkosten,expense,,,7
-480,Geringwertige Wirtschaftsgüter bis 800 €,expense,,,
-4806,Wartungskosten Hard- und Software,expense,,,19
-4830,Abschreibungen Sachanlagen,expense,,,0
-4855,Sofortabschreibung GWG,expense,,,19
-490,Sonstige Betriebs- und Geschäftsausstattung,expense,,,
-4900,Sonstige betriebliche Aufwendungen,expense,,,19
-4910,Porto,expense,,,0
-4920,Telefon,expense,,,19
-4925,Telefax und Internetkosten,expense,,,19
-4930,Bürobedarf,expense,,,19
-4940,"Zeitschriften, Bücher",expense,,,7
-4945,Fortbildungskosten,expense,,,19
-4950,Rechts- und Beratungskosten,expense,,,19
-4955,Buchführungskosten,expense,,,19
-4964,Aufwendungen für Lizenzen / Software-Abos,expense,,,19
-4970,Nebenkosten des Geldverkehrs,expense,,,0
-8336,"Erlöse sonstige Leistungen EU, Leistungsempfänger schuldet USt (§ 13b)",revenue,21,,0
-8338,"Erlöse Leistungen Drittland, im Inland nicht steuerbar",revenue,45,,0
-8400,Erlöse 19 % USt,revenue,,Y,19
+number,name,type,vat_field,auto,default_rate,split,deductible,euer
+0027,EDV-Software,asset,,,19,,,
+0420,Büroeinrichtung,asset,,,19,,,
+0485,Wirtschaftsgüter Sammelposten,asset,,,19,,,
+0490,Sonstige Betriebs- und Geschäftsausstattung,asset,,,19,,,
+1000,Kasse,cash,,,,,,
+1200,Bank,cash,,,,,,
+1780,Umsatzsteuer-Vorauszahlungen,tax,,,0,,,
+1790,Umsatzsteuer Vorjahr,tax,,,0,,,
+1800,Privatentnahmen allgemein,private,,,0,,,
+1810,Privatsteuern (ESt-Vorauszahlungen),private,,,0,,,
+1890,Privateinlagen,private,,,0,,,
+3123,Sonstige Leistungen EU-Unternehmer 19 % VSt und 19 % USt (§ 13b),expense,46,Y,19,,,228
+420,Büroeinrichtung,expense,,,,,,
+4288,Tagespauschale häusliche Wohnung (Homeoffice),expense,,,0,,,163
+4360,Versicherungen,expense,,,0,,,223
+4380,Beiträge,expense,,,0,,,223
+4600,Werbekosten,expense,,,19,,,224
+4650,Bewirtungskosten,expense,,,19,4654:30,,175
+4654,Nicht abzugsfähige Bewirtungskosten (30 %),expense,,,19,,0,165
+4673,RK Unt. Fahrtkosten,expense,,,7,,,146
+4674,RK Unt. Verpflegungsmehraufwand,expense,,,0,,,171
+4676,RK Unt. Übern.aufwand und Nebenkosten,expense,,,7,,,221
+480,Geringwertige Wirtschaftsgüter bis 800 €,expense,,,,,,
+4806,Wartungskosten Hard- und Software,expense,,,19,,,228
+4822,Abschreibungen auf immaterielle Vermögensgegenstände,expense,,,0,,,131
+4830,Abschreibungen Sachanlagen,expense,,,0,,,130
+4855,Sofortabschreibung GWG,expense,,,19,,,132
+4862,Abschreibungen auf den Sammelposten Wirtschaftsgüter,expense,,,0,,,137
+490,Sonstige Betriebs- und Geschäftsausstattung,expense,,,,,,
+4900,Sonstige betriebliche Aufwendungen,expense,,,19,,,183
+4910,Porto,expense,,,0,,,183
+4920,Telefon,expense,,,19,,,280
+4925,Telefax und Internetkosten,expense,,,19,,,280
+4930,Bürobedarf,expense,,,19,,,229
+4940,"Zeitschriften, Bücher",expense,,,7,,,229
+4945,Fortbildungskosten,expense,,,19,,,281
+4950,Rechts- und Beratungskosten,expense,,,19,,,194
+4955,Buchführungskosten,expense,,,19,,,194
+4964,Aufwendungen für Lizenzen / Software-Abos,expense,,,19,,,228
+4970,Nebenkosten des Geldverkehrs,expense,,,0,,,183
+8336,"Erlöse sonstige Leistungen EU, Leistungsempfänger schuldet USt (§ 13b)",revenue,21,,0,,,
+8338,"Erlöse Leistungen Drittland, im Inland nicht steuerbar",revenue,45,,0,,,
+8400,Erlöse 19 % USt,revenue,,Y,19,,,
+9000,Saldenvorträge,neutral,,,0,,,
